@@ -66,7 +66,15 @@
 
 ### 제작 대화로 규격 등록하기
 
-1. 도구 호출을 지원하는 모델과 연결한 뒤 제작 대화에 사이트 이름과 제작 규격을 붙여 넣습니다.
+**연결·설정 → 모델 연결**에서 도구 호출을 지원하는 모델을 연결하세요. 계정과 요금제에 따라 선택할 수 있는 모델이 다릅니다.
+
+| 스튜디오 연결 | 도구 호출을 지원하는 모델 예시 |
+| --- | --- |
+| ChatGPT 구독 (Codex) | [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) |
+| Claude (Anthropic) | [Claude Opus 5.5, Claude Sonnet 5.5](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) |
+| Antigravity (구글 AI 구독) | [Gemini 4 Neon](https://aistudio.google.com/docs/models/gemini-4-neon), [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) |
+
+1. **역할·지침 → 제작 대화**에서 연결한 모델을 선택한 뒤, 프로젝트의 **제작 대화**에 사이트 이름과 제작 규격을 붙여 넣습니다.
 2. 새 사이트는 “이 규격을 스튜디오 플랫폼에 등록해 줘”, 수정할 때는 “기존 ○○의 도입부 한도만 2,000자로 바꿔 줘”처럼 요청하세요.
 3. **플랫폼**에서 저장된 문서 칸, 이름 변수와 메모를 확인합니다. 다른 화면에서 같은 항목이 먼저 바뀌었다면 최신 규격을 다시 조회한 뒤 수정하세요.
 
