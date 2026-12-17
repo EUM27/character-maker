@@ -4,15 +4,22 @@ AI와 대화하며 캐릭터의 성격과 말투를 정하고, 설정 문서·�
 
 ## 다운로드
 
-**[캐릭터 메이커 1.0.15 설치 파일 받기 · Windows 64비트](https://github.com/EUM27/character-maker/releases/download/v1.0.15/Character-Maker-Setup.exe)**
+**[캐릭터 메이커 1.0.16 설치 파일 받기 · Windows 64비트](https://github.com/EUM27/character-maker/releases/download/v1.0.16/Character-Maker-Setup.exe)**
 
-[간단 사용 가이드](https://github.com/EUM27/character-maker/releases/download/v1.0.15/Character-Maker-Quick-Start-KO.txt) · [사용 설명서](GUIDE.md) · [구독 연결과 면책 안내](GUIDE.md#구독-계정-연결과-이용-시-주의사항) · [모든 버전](https://github.com/EUM27/character-maker/releases)
+[간단 사용 가이드](https://github.com/EUM27/character-maker/releases/download/v1.0.16/Character-Maker-Quick-Start-KO.txt) · [사용 설명서](GUIDE.md) · [구독 연결과 면책 안내](GUIDE.md#구독-계정-연결과-이용-시-주의사항) · [모든 버전](https://github.com/EUM27/character-maker/releases)
 
 1. `Character-Maker-Setup.exe` 파일 하나를 내려받아 실행하세요. 설치 후 바탕화면이나 시작 메뉴의 **캐릭터 메이커** 바로가기로 열 수 있습니다.
 2. **연결·설정 → 모델 연결**에서 본인이 사용할 AI를 등록하고 **역할·지침**에서 제작 대화 모델을 지정하세요. 이미지 생성은 **이미지 모델** 탭에서 연결합니다.
 3. **프로젝트**에서 이름과 진행 스킬을 골라 새 프로젝트를 만드세요. 새 프로젝트는 **첫 반응부터 만들기**로 시작합니다.
 
 프로그램에 AI 계정이나 API 키는 포함되어 있지 않습니다. 구독 한도와 API 비용은 선택한 서비스에 따라 달라집니다. 기존 사용자는 업데이트 전에 **연결·설정 → 백업·복원**에서 작업물을 백업해 두세요.
+
+## 1.0.16 변경 사항
+
+- **첫 반응부터 만들기**에 소재를 적으면 첫 장면과 인물의 성격·말투·관계를 한 답변에서 제안합니다. 확인이 필요한 질문은 끝에 모아 받습니다.
+- 첫 답장 시험은 원하는 경우에만 진행합니다. 이미 정한 장면이나 원고가 있다면 그 지점에서 바로 작업할 수 있습니다.
+- 테스트 플레이의 편집기 이름을 **테스트 프롬프트 편집기**로 통일했습니다.
+- 이전 버전의 기본 제작 지침은 자동 갱신됩니다. 직접 편집한 지침과 기존 작품은 유지됩니다.
 
 ## 1.0.15 변경 사항
 
@@ -94,8 +101,8 @@ AI와 대화하며 캐릭터의 성격과 말투를 정하고, 설정 문서·�
 
 이 버전은 코드 서명이 없어 Windows에서 게시자를 확인할 수 없다는 안내가 표시될 수 있습니다. 파일을 실행하기 전에 다운로드 출처와 다음 값을 확인하세요.
 
-- 파일 크기 127,339,336바이트
-- SHA-256 `0815c196a47d72a61bff47c1e81aacd72893366fba8a06969f408e44f3925f23`
+- 파일 크기 127,340,090바이트
+- SHA-256 `5772d3c66519bb3adcba0414e383fc87608aab1dbe07cc0ec91b4e586960791b`
 
 다운로드한 폴더에서 PowerShell을 열고 아래 명령을 실행하면 해시를 확인할 수 있습니다.
 
