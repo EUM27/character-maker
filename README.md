@@ -4,15 +4,22 @@ AI와 대화하며 캐릭터의 성격과 말투를 정하고, 설정 문서·�
 
 ## 다운로드
 
-**[캐릭터 메이커 1.0.17 설치 파일 받기 · Windows 64비트](https://github.com/EUM27/character-maker/releases/download/v1.0.17/Character-Maker-Setup.exe)**
+**[캐릭터 메이커 1.0.18 설치 파일 받기 · Windows 64비트](https://github.com/EUM27/character-maker/releases/download/v1.0.18/Character-Maker-Setup.exe)**
 
-[간단 사용 가이드](https://github.com/EUM27/character-maker/releases/download/v1.0.17/Character-Maker-Quick-Start-KO.txt) · [사용 설명서](GUIDE.md) · [구독 연결과 면책 안내](GUIDE.md#구독-계정-연결과-이용-시-주의사항) · [모든 버전](https://github.com/EUM27/character-maker/releases)
+[간단 사용 가이드](https://github.com/EUM27/character-maker/releases/download/v1.0.18/Character-Maker-Quick-Start-KO.txt) · [사용 설명서](GUIDE.md) · [구독 연결과 면책 안내](GUIDE.md#구독-계정-연결과-이용-시-주의사항) · [모든 버전](https://github.com/EUM27/character-maker/releases)
 
 1. `Character-Maker-Setup.exe` 파일 하나를 내려받아 실행하세요. 설치 후 바탕화면이나 시작 메뉴의 **캐릭터 메이커** 바로가기로 열 수 있습니다.
 2. **연결·설정 → 모델 연결**에서 본인이 사용할 AI를 등록하고 **역할·지침**에서 제작 대화 모델을 지정하세요. 이미지 생성은 **이미지 모델** 탭에서 연결합니다.
 3. **프로젝트**에서 이름과 진행 스킬을 골라 새 프로젝트를 만드세요. 새 프로젝트는 **첫 반응부터 만들기**로 시작합니다.
 
 프로그램에 AI 계정이나 API 키는 포함되어 있지 않습니다. 구독 한도와 API 비용은 선택한 서비스에 따라 달라집니다. 기존 사용자는 업데이트 전에 **연결·설정 → 백업·복원**에서 작업물을 백업해 두세요.
+
+## 1.0.18 변경 사항
+
+- **감정 에셋과 상황 삽화**에서 NovelAI V5 이미지 레퍼런스를 켜면 **고정 범위** 옆에 **의상 고정**이 표시됩니다. 기준 이미지의 옷을 유지하려면 켜고, 다른 옷을 입히려면 체크를 풀고 의상 태그를 바꾸세요.
+- **캐릭터와 화풍**에서는 기본으로 켜지고 **캐릭터 외형만 고정**에서는 꺼집니다. **화풍만 고정**에는 표시되지 않습니다. 인물별로 감정 에셋과 상황 삽화에 설정을 따로 저장할 수 있습니다.
+- V5의 레퍼런스 강도를 최대 5까지 조절할 수 있습니다. 충실도는 V4.5에서 조절합니다.
+- Vertex AI에 도구 설정을 보낼 때 빈 선택지를 걸러내도록 수정했습니다. 성격이나 인트로 뽑기에서 빈 선택지 때문에 발생하던 400 오류를 해결했습니다.
 
 ## 1.0.17 변경 사항
 
@@ -108,8 +115,8 @@ AI와 대화하며 캐릭터의 성격과 말투를 정하고, 설정 문서·�
 
 이 버전은 코드 서명이 없어 Windows에서 게시자를 확인할 수 없다는 안내가 표시될 수 있습니다. 파일을 실행하기 전에 다운로드 출처와 다음 값을 확인하세요.
 
-- 파일 크기 127,447,255바이트
-- SHA-256 `8c948f91dfc729067298e067f18b31318857328a2fc037ce7407db2d7926b731`
+- 파일 크기 127,448,051바이트
+- SHA-256 `ebec71022f85493c36645e739dd99e44a7f8cb5763e71f65a13e1be2c0eb4a78`
 
 다운로드한 폴더에서 PowerShell을 열고 아래 명령을 실행하면 해시를 확인할 수 있습니다.
 
